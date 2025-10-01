@@ -1,0 +1,29 @@
+GET http://localhost:8080/api/contacts
+
+###
+GET http://localhost:8080/api/contacts/2
+
+###
+POST http://localhost:8080/api/contacts
+Content-Type: application/json
+
+{
+  "name": "Alice Johnson",
+  "phone": "5559988776",
+  "email": "alice.johnson@example.com",
+  "address": "123 Main Street"
+}
+
+###
+PUT http://localhost:8080/api/contacts/2
+Content-Type: application/json
+
+{
+  "name": "Jane Smith",
+  "phone": "9876543219",
+  "email": "jane.smith@example.com",
+  "address": "221B Baker Street"
+}
+
+###
+DELETE  http://localhost:8080/api/contacts/5
