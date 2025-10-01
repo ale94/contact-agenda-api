@@ -16,8 +16,10 @@ import org.springframework.web.bind.annotation.RestController;
 import com.ale94.contact_manager_api.entities.ContactEntity;
 import com.ale94.contact_manager_api.services.ContactService;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.RequiredArgsConstructor;
 
+@Tag(name = "Contact")
 @RestController
 @RequestMapping("api/contacts")
 @RequiredArgsConstructor
