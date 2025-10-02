@@ -1,11 +1,14 @@
 GET http://localhost:8080/api/contacts
+Authorization: Basic user:123
 
 ###
 GET http://localhost:8080/api/contacts/2
+Authorization: Basic user:123
 
 ###
 POST http://localhost:8080/api/contacts
 Content-Type: application/json
+Authorization: Basic admin:123
 
 {
   "name": "Alice Johnson",
@@ -17,6 +20,7 @@ Content-Type: application/json
 ###
 PUT http://localhost:8080/api/contacts/2
 Content-Type: application/json
+Authorization: Basic admin:123
 
 {
   "name": "Jane Smith",
@@ -26,4 +30,5 @@ Content-Type: application/json
 }
 
 ###
-DELETE  http://localhost:8080/api/contacts/5
+DELETE  http://localhost:8080/api/contacts/6
+Authorization: Basic admin:123
